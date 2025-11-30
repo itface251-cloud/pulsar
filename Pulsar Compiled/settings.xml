@@ -1,0 +1,23 @@
+<settings>
+  <DiscordRPC>False</DiscordRPC>
+  <ListenPort>94</ListenPort>
+  <DarkMode>False</DarkMode>
+  <IPv6Support>False</IPv6Support>
+  <AutoListen>False</AutoListen>
+  <ShowPopup>False</ShowPopup>
+  <UseUPnP>False</UseUPnP>
+  <ShowToolTip>False</ShowToolTip>
+  <EnableNoIPUpdater>False</EnableNoIPUpdater>
+  <EventLog>True</EventLog>
+  <NoIPHost>
+  </NoIPHost>
+  <NoIPUsername>
+  </NoIPUsername>
+  <NoIPPassword>
+  </NoIPPassword>
+  <TelegramChatID>
+  </TelegramChatID>
+  <TelegramBotToken>
+  </TelegramBotToken>
+  <TelegramNotifications>False</TelegramNotifications>
+</settings>
